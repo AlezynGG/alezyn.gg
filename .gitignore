@@ -16,3 +16,8 @@ assinatura_secreta*
 chaves_geradas*
 gerador_de_chaves*
 alezyn_gg_chaves/
+
+# historico e pacotes de cada pessoa
+minhas_partidas.json
+pacotes_amigo/
+pacote_amigo.json
