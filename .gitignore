@@ -1,0 +1,18 @@
+# nunca publicar: chave da Riot, dados e configuracao de cada pessoa
+chave_riot*
+*.db
+*.db-shm
+*.db-wal
+config.json
+nomes_cache*.json
+imagens_cache/
+__pycache__/
+*.spec
+build/
+dist/
+
+# gerador de chaves do produto: fica so com quem faz o app
+assinatura_secreta*
+chaves_geradas*
+gerador_de_chaves*
+alezyn_gg_chaves/
